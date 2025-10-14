@@ -1,0 +1,111 @@
+
+   body{
+    margin: 0px;
+    padding: 0px;
+   }
+
+   a {
+    color: black;
+    text-decoration: none;
+  
+   }
+   
+   .grid{
+    margin-top: 5px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 2 colunas iguais */
+    gap: 40px; /* espaço entre os itens */
+    justify-items: center;
+   }
+
+
+ 
+ 
+    .card {
+      background-image: url("../imgs/imagem.png");
+      background-position: center;
+      background-size: cover;
+      border-radius: 42px;
+      width: 325px;
+      height: 400px;
+      box-shadow: 0px 3px 6px rgba(0,0,0,0.2);
+      box-shadow: 7px 7px 5px rgba(0, 0, 0, 0.199);
+    }
+
+    .man{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      margin-top: 30px;
+      height: 180px;
+    }
+
+    .fot{
+      width: 220px;
+      height: 140px;
+      border-radius: 9px;
+    }
+
+    .k{
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    .nome{
+      color: white;
+      font-family: krona one;
+      font-size: larger;
+    }
+
+    .dec{
+      text-align: center;
+      font-size: small;
+      color: white;
+      width: 180px;
+      height:fit-content;
+  }
+
+  .b{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 100%;
+  }
+
+  .ve{
+    display: flex;
+    background-color: rgb(235, 235, 235);
+    width: 150px;
+    height: 35px;
+    border-radius: 12px;
+  }
+
+  .por{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    width: 100px;
+    margin-right: 10px;
+    height: 100%;
+    font-family: inter;
+  }
+
+  .fds{
+    width: 40px;
+  }
+
+  .ball{
+    margin-top: 3px;
+    width: 30px;
+    height: 30px;
+    border-radius: 30px;
+    background-color: #C5D4ED;
+    background-image: url(../imgs/arrow_right_alt_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg);
+    background-size: 20px;
+    background-position: center;
+    background-repeat: no-repeat;
+
+  }
